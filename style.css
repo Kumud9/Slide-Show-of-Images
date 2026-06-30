@@ -1,0 +1,50 @@
+*{
+    box-sizing: border-box;
+}
+body, html{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgb(234, 218, 188);
+}
+.images{
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    position: absolute;
+    top: 20%;left: 37%;
+    height: 500px;
+    width: 400px;
+    background-color: transparent; 
+
+    
+}
+.images img{
+    height: 400px;
+    width: 350px;
+     position: relative;
+    top: 5%;left: 1%;
+}
+.images img {
+    display: none;
+    transition: opacity 0.8s ease;
+}
+button:hover{
+    background-color: rgb(83, 19, 19);
+}
+
+button{
+    height: 50px;
+    width: 150px;
+    border-radius: 25px;
+    border: 2px solid white;
+    color: white;
+    background-color: rgb(168, 17, 17);
+    font-size: 20px;
+    position: absolute;
+    top: 10%;
+    left: 45%;
+}
+
